@@ -30,7 +30,7 @@ Změny vyhrazeny, případné další závody budou doplněny v průběhu zimy.
 
 - [Krušnohorská 30](https://k30.online/), 30. - 31. ledna, Nové Město v Krušných horách
 
-- [Orlický maraton](https://www.orlickymaraton.cz/), 6. - 7. února, Deštné v Orlických horách
+- [Orlický maraton](https://orlickymaraton.cz/), 6. - 7. února, Deštné v Orlických horách
 
 - [Jizerská 50](https://jiz50.cz/), 11. - 14. února, Bedřichov
 
@@ -55,6 +55,6 @@ Změny vyhrazeny, případné další závody budou doplněny v průběhu zimy.
 ## Konkurenční listiny nejen dálkových běhů:
 
 - [Svaz lyžařů ČR](https://evidence.czech-ski.com/kalendar-a-vysledky)
-- [Ski Classics](https://www.skiclassics.com/)
+- [Ski Classics](https://skiclassics.com/)
 - [Worldloppet](https://www.worldloppet.com/)
 - [Euroloppet](https://www.euroloppet.com/)

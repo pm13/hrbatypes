@@ -16,39 +16,39 @@ Změny vyhrazeny, případné další závody budou doplněny v průběhu zimy.
 
 ## [VŠ liga](https://www.vs-liga.cz/)
 
-- **1. kolo** 11. ledna, Horní Mísečky
-- **2. kolo** 16. - 18. února, Akademické mistrovství ČR, Nové Město na Moravě
-- **3. kolo** 7. - 8. března, Jablonec nad Nisou - Břízky
+- **1. kolo** 3. ledna, Horní Mísečky
+- **2. kolo** ???, Akademické mistrovství ČR, Nové Město na Moravě
+- **3. kolo** ???, Jablonec nad Nisou - Břízky
 
 ## Něco pro dálkoplazy
 
-- [Bedřichovský Night Light Marathon](https://stopaprozivot.cz/zavody/bnlm/propozice), 9. - 10. ledna, Bedřichov
+- [Bedřichovský Night Light Marathon](https://stopaprozivot.cz/zavody/bnlm/propozice), 8. - 9. ledna, Bedřichov
 
-- [Šumavský skimaraton](https://www.skisumava.cz/ski), 21. - 22. února, Kvilda
+- [Šumavský skimaraton](https://www.skisumava.cz/ski), 16. - 17. ledna, Kvilda
 
-- [Krkonošská 70](https://www.krkonosska70.cz/), 8. března, Špindlerův Mlýn
+- [Krkonošská 70](https://www.krkonosska70.cz/), 23. ledna, Špindlerův Mlýn
 
-- [Orlický maraton](https://www.orlickymaraton.cz/), 7. - 8. února, Deštné v Orlických horách
+- [Krušnohorská 30](https://k30.online/), 30. - 31. ledna, Nové Město v Krušných horách
 
-- [Jizerská 50](https://jiz50.cz/), 29. ledna - 1. února, Bedřichov
+- [Orlický maraton](https://www.orlickymaraton.cz/), 6. - 7. února, Deštné v Orlických horách
 
-- [BoBoloppet](https://www.boboloppet.com/boboloppet/), 7. února, Bedřichov
+- [Jizerská 50](https://jiz50.cz/), 11. - 14. února, Bedřichov
 
-- [Karlův běh](https://www.karluvbeh.cz/), 14. - 15. února, Boží Dar
+- [BoBoloppet](https://www.boboloppet.com/boboloppet/), 20. února, Bedřichov
 
-- [Lužická 30](https://skipolevsko.estranky.cz/clanky/zavody/luzicka-tricitka/), 7. února, Polevsko
+- [Karlův běh](https://www.karluvbeh.cz/), ???, Boží Dar
 
-- [Krušnohorská 30](https://k30.online/), 21. - 22. února, Nové Město v Krušných horách
+- [Lužická 30](https://skipolevsko.estranky.cz/clanky/zavody/luzicka-tricitka/), ???, Polevsko
 
-- [JeLyMan](https://jelyman.ssu.cz/), 21. - 22. února, Paprsek
+- [JeLyMan](https://jelyman.ssu.cz/), 27. - 28. února, Paprsek
 
 ## Ostatní závody hodné vážného zřetele
 
-- [Velká cena Jilemnice](https://evidence.czech-ski.com/kalendar-a-vysledky/5167/informace-o-zavode), 20. prosince, Horní Mísečky
+- [Velká cena Jilemnice](https://evidence.czech-ski.com/kalendar-a-vysledky/5167/informace-o-zavode), 19. prosince, Horní Mísečky
 
-- [Polevská lyže](https://skipolevsko.estranky.cz/clanky/zavody/polevska-lyze/), 17. ledna, Polevsko
+- [Polevská lyže](https://skipolevsko.estranky.cz/clanky/zavody/polevska-lyze/), 16. ledna, Polevsko
 
-- [Hojnovodská Zlatá lyže](https://www.hojna-voda.eu/index.php/akce/hojna-voda-2/hojnovodska-zlata-lyze-2026), 8. února, Hojná Voda
+- [Hojnovodská Zlatá lyže](https://www.hojna-voda.eu/index.php/akce/hojna-voda-2/hojnovodska-zlata-lyze-2026), ???, Hojná Voda
 
 - [SKI Senohraby](https://www.sose.cz/), podle aktuální sněhové situace, Senohraby
 

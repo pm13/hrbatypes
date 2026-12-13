@@ -4,7 +4,7 @@ Title: Odkazy
 
 ## Nejrůznější důležité stránky
 
-- [VSK MFF UK](http://vsk.mff.cuni.cz/)
+- [VSK MFF UK](https://vsk.mff.cuni.cz/)
 - [Svaz lyžařů ČR](https://www.czech-ski.com/)
 - [Kam za sněhem](https://www.kamzasnehem.cz/)
 - [Bílé stopy](https://www.bilestopy.com/)

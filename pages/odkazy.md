@@ -11,7 +11,8 @@ Title: Odkazy
 - [Jizerská o.p.s.](https://www.jizerskaops.cz/)
 - [Bílá stopa Šumava](https://bilastopa.cz/)
 - [Lyžařské běžecké trasy KK](https://kakraj.maps.arcgis.com/apps/webappviewer/index.html?id=5b365e1b12104e8c9b80967cf8dc7de7)
-- [Deštné v Orlických horách](https://destne.info/zima/bezky)
+- [Běžky v Orlických horách](https://bezkyorlickehory.cz/)
+- [Jdeme na běžky](https://jdemenabezky.cz/)
 
 ## Předpovědi počasí
 

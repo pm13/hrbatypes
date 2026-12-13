@@ -7,12 +7,11 @@ Title: Odkazy
 - [VSK MFF UK](http://vsk.mff.cuni.cz/)
 - [Svaz lyžařů ČR](https://www.czech-ski.com/)
 - [Kam za sněhem](https://www.kamzasnehem.cz/)
-- [Bílé stopy](https://bilestopy.cz/)
-- [Skimapa](http://skimapa.cz/)
+- [Bílé stopy](https://www.bilestopy.com/)
 - [Jizerská o.p.s.](https://www.jizerskaops.cz/)
 - [Bílá stopa Šumava](https://bilastopa.cz/)
 - [Lyžařské běžecké trasy KK](https://kakraj.maps.arcgis.com/apps/webappviewer/index.html?id=5b365e1b12104e8c9b80967cf8dc7de7)
-- [Deštné v Orlických horách](https://www.destne.info/#/bezky)
+- [Deštné v Orlických horách](https://destne.info/zima/bezky)
 
 ## Předpovědi počasí
 

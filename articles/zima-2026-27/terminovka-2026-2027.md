@@ -1,6 +1,6 @@
 ---
 Title: Termínovka 2026/2027
-Date: 2027-12-12 21:58:54
+Date: 2027-12-14 8:58:21
 Category: Zima 2026/27
 Author: Petr
 Sticky: 1
@@ -44,7 +44,7 @@ Změny vyhrazeny, případné další závody budou doplněny v průběhu zimy.
 
 ## Ostatní závody hodné vážného zřetele
 
-- [Velká cena Jilemnice](https://evidence.czech-ski.com/kalendar-a-vysledky/5167/informace-o-zavode), 19. prosince, Horní Mísečky
+- [Velká cena Jilemnice](https://evidence.czech-ski.com/kalendar-a-vysledky/7266/informace-o-zavode), 19. prosince, Horní Mísečky
 
 - [Polevská lyže](https://skipolevsko.estranky.cz/clanky/zavody/polevska-lyze/), 16. ledna, Polevsko
 

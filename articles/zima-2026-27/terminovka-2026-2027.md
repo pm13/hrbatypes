@@ -36,11 +36,11 @@ Změny vyhrazeny, případné další závody budou doplněny v průběhu zimy.
 
 - [BoBoloppet](https://www.boboloppet.com/boboloppet/), 20. února, Bedřichov
 
+- [JeLyMan](https://jelyman.ssu.cz/), 27. - 28. února, Paprsek
+
 - [Karlův běh](https://www.karluvbeh.cz/), ???, Boží Dar
 
 - [Lužická 30](https://skipolevsko.estranky.cz/clanky/zavody/luzicka-tricitka/), ???, Polevsko
-
-- [JeLyMan](https://jelyman.ssu.cz/), 27. - 28. února, Paprsek
 
 ## Ostatní závody hodné vážného zřetele
 

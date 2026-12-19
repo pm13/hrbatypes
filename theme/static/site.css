@@ -1,4 +1,4 @@
-/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+/*! tailwindcss v4.3.5 | MIT License | https://tailwindcss.com */
 @layer properties;
 @layer theme, base, components, utilities;
 @layer theme {
@@ -197,127 +197,177 @@
       font-size: var(--fontsize, 0.875rem);
       border: var(--border) solid transparent;
       anchor-name: var(--mm-anchor);
-      transition: background-color 200ms ease-out, color 200ms ease-out;
-    }
-    .megamenu [popovertarget]:focus-visible {
-      outline: 2px solid var(--color-base-content);
-      outline-offset: 2px;
-    }
-    .megamenu [popovertarget]:after {
-      --tw-content: "";
-      content: var(--tw-content);
-      pointer-events: none;
-      inset-inline-end: 1.4rem;
-      box-shadow: inset 2px 2px;
-      transition: opacity 200ms ease-out, rotate 200ms ease-out;
-      width: 0.375rem;
-      height: 0.375rem;
-      display: block;
-      opacity: 0.25;
-      rotate: -135deg;
-      @media (forced-colors: active) {
-        border-style: solid;
-        border-width: 2px 0 0 2px;
+      @media (prefers-reduced-motion: no-preference) {
+        transition: background-color 200ms ease-out, color 200ms ease-out;
+      }
+      &:focus-visible {
+        outline: 2px solid var(--color-base-content);
+        outline-offset: 2px;
+      }
+      &:after {
+        --tw-content: "";
+        content: var(--tw-content);
+        pointer-events: none;
+        inset-inline-end: 1.4rem;
+        box-shadow: inset 2px 2px;
+        @media (prefers-reduced-motion: no-preference) {
+          transition: opacity 200ms ease-out, rotate 200ms ease-out;
+        }
+        width: 0.375rem;
+        height: 0.375rem;
+        display: block;
+        opacity: 0.25;
+        rotate: -135deg;
+        @media (forced-colors: active) {
+          border-style: solid;
+          border-width: 2px 0 0 2px;
+        }
+      }
+      &:nth-child(1 of [popovertarget]) {
+        --mm-anchor: --mm1;
+      }
+      &:nth-child(2 of [popovertarget]) {
+        --mm-anchor: --mm2;
+      }
+      &:nth-child(3 of [popovertarget]) {
+        --mm-anchor: --mm3;
+      }
+      &:nth-child(4 of [popovertarget]) {
+        --mm-anchor: --mm4;
+      }
+      &:nth-child(5 of [popovertarget]) {
+        --mm-anchor: --mm5;
+      }
+      &:nth-child(6 of [popovertarget]) {
+        --mm-anchor: --mm6;
+      }
+      &:nth-child(7 of [popovertarget]) {
+        --mm-anchor: --mm7;
+      }
+      &:nth-child(8 of [popovertarget]) {
+        --mm-anchor: --mm8;
+      }
+      &:nth-child(9 of [popovertarget]) {
+        --mm-anchor: --mm9;
+      }
+      &:nth-child(10 of [popovertarget]) {
+        --mm-anchor: --mm10;
       }
     }
-    .megamenu [popovertarget]:nth-of-type(1) {
-      --mm-anchor: --mm1;
+    .megamenu > :is(a, button):not([popovertarget]) {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      cursor: pointer;
+      align-items: center;
+      gap: calc(0.25rem * 3);
+      padding-inline: var(--mm-p, 1rem);
+      height: var(--size);
+      font-size: var(--fontsize, 0.875rem);
+      border: var(--border) solid transparent;
+      background-color: transparent;
+      anchor-name: var(--mm-anchor);
+      transition: background-color 200ms ease-out, color 200ms ease-out;
+      &:focus-visible {
+        outline: 2px solid var(--color-base-content);
+        outline-offset: 2px;
+      }
+      &:nth-child(1 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml1;
+      }
+      &:nth-child(2 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml2;
+      }
+      &:nth-child(3 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml3;
+      }
+      &:nth-child(4 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml4;
+      }
+      &:nth-child(5 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml5;
+      }
+      &:nth-child(6 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml6;
+      }
+      &:nth-child(7 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml7;
+      }
+      &:nth-child(8 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml8;
+      }
+      &:nth-child(9 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml9;
+      }
+      &:nth-child(10 of :is(a, button):not([popovertarget])) {
+        --mm-anchor: --mml10;
+      }
     }
-    .megamenu [popovertarget]:nth-of-type(2) {
-      --mm-anchor: --mm2;
-    }
-    .megamenu [popovertarget]:nth-of-type(3) {
-      --mm-anchor: --mm3;
-    }
-    .megamenu [popovertarget]:nth-of-type(4) {
-      --mm-anchor: --mm4;
-    }
-    .megamenu [popovertarget]:nth-of-type(5) {
-      --mm-anchor: --mm5;
-    }
-    .megamenu [popovertarget]:nth-of-type(6) {
-      --mm-anchor: --mm6;
-    }
-    .megamenu [popovertarget]:nth-of-type(7) {
-      --mm-anchor: --mm7;
-    }
-    .megamenu [popovertarget]:nth-of-type(8) {
-      --mm-anchor: --mm8;
-    }
-    .megamenu [popovertarget]:nth-of-type(9) {
-      --mm-anchor: --mm9;
-    }
-    .megamenu [popovertarget]:nth-of-type(10) {
-      --mm-anchor: --mm10;
-    }
-    .megamenu:not(:has([popovertarget]:hover, [popover]:popover-open)) .megamenu-active {
+    .megamenu:not(:has([popovertarget]:hover,  > :is(a, button):not([popovertarget]):hover, [popover]:popover-open ) ) .megamenu-active {
       background-color: transparent;
     }
-    .megamenu:has([popovertarget]:hover):not(:has([popover]:popover-open)) .megamenu-active {
-      inset: anchor(var(--mm-anchor) top) anchor(var(--mm-anchor) end) anchor(var(--mm-anchor) bottom) anchor(var(--mm-anchor) start);
+    .megamenu:has([popovertarget]:hover):not(:has([popover]:popover-open)) .megamenu-active, .megamenu:has( > :is(a, button):not([popovertarget]):hover):not(:has([popover]:popover-open)) .megamenu-active, .megamenu:has([popover]:popover-open) .megamenu-active {
+      inset: anchor(var(--mm-anchor) top) anchor(var(--mm-anchor) right) anchor(var(--mm-anchor) bottom) anchor(var(--mm-anchor) left);
     }
-    .megamenu:has([popover]:popover-open) .megamenu-active {
-      inset: anchor(var(--mm-anchor) top) anchor(var(--mm-anchor) end) anchor(var(--mm-anchor) bottom) anchor(var(--mm-anchor) start);
-    }
-    .megamenu:has([popovertarget]:nth-of-type(1):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(1 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(1 of [popover]):popover-open) {
       --mm-anchor: --mm1;
     }
-    .megamenu:has([popover]:nth-of-type(1):popover-open) {
-      --mm-anchor: --mm1;
-    }
-    .megamenu:has([popovertarget]:nth-of-type(2):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(2 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(2 of [popover]):popover-open) {
       --mm-anchor: --mm2;
     }
-    .megamenu:has([popover]:nth-of-type(2):popover-open) {
-      --mm-anchor: --mm2;
-    }
-    .megamenu:has([popovertarget]:nth-of-type(3):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(3 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(3 of [popover]):popover-open) {
       --mm-anchor: --mm3;
     }
-    .megamenu:has([popover]:nth-of-type(3):popover-open) {
-      --mm-anchor: --mm3;
-    }
-    .megamenu:has([popovertarget]:nth-of-type(4):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(4 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(4 of [popover]):popover-open) {
       --mm-anchor: --mm4;
     }
-    .megamenu:has([popover]:nth-of-type(4):popover-open) {
-      --mm-anchor: --mm4;
-    }
-    .megamenu:has([popovertarget]:nth-of-type(5):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(5 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(5 of [popover]):popover-open) {
       --mm-anchor: --mm5;
     }
-    .megamenu:has([popover]:nth-of-type(5):popover-open) {
-      --mm-anchor: --mm5;
-    }
-    .megamenu:has([popovertarget]:nth-of-type(6):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(6 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(6 of [popover]):popover-open) {
       --mm-anchor: --mm6;
     }
-    .megamenu:has([popover]:nth-of-type(6):popover-open) {
-      --mm-anchor: --mm6;
-    }
-    .megamenu:has([popovertarget]:nth-of-type(7):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(7 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(7 of [popover]):popover-open) {
       --mm-anchor: --mm7;
     }
-    .megamenu:has([popover]:nth-of-type(7):popover-open) {
-      --mm-anchor: --mm7;
-    }
-    .megamenu:has([popovertarget]:nth-of-type(8):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(8 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(8 of [popover]):popover-open) {
       --mm-anchor: --mm8;
     }
-    .megamenu:has([popover]:nth-of-type(8):popover-open) {
-      --mm-anchor: --mm8;
-    }
-    .megamenu:has([popovertarget]:nth-of-type(9):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(9 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(9 of [popover]):popover-open) {
       --mm-anchor: --mm9;
     }
-    .megamenu:has([popover]:nth-of-type(9):popover-open) {
-      --mm-anchor: --mm9;
-    }
-    .megamenu:has([popovertarget]:nth-of-type(10):hover):not(:has([popover]:popover-open)) {
+    .megamenu:has([popovertarget]:nth-child(10 of [popovertarget]):hover):not(:has([popover]:popover-open)), .megamenu:has([popover]:nth-child(10 of [popover]):popover-open) {
       --mm-anchor: --mm10;
     }
-    .megamenu:has([popover]:nth-of-type(10):popover-open) {
-      --mm-anchor: --mm10;
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 1 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml1;
+    }
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 2 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml2;
+    }
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 3 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml3;
+    }
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 4 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml4;
+    }
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 5 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml5;
+    }
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 6 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml6;
+    }
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 7 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml7;
+    }
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 8 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml8;
+    }
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 9 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml9;
+    }
+    .megamenu:has( > :is(a, button):not([popovertarget]):nth-child( 10 of :is(a, button):not([popovertarget])):hover ):not(:has([popover]:popover-open)) {
+      --mm-anchor: --mml10;
     }
     .megamenu [popovertarget]:has( + [popover]:popover-open):after {
       opacity: 1;
@@ -336,12 +386,14 @@
       max-block-size: calc(100% - 0.25rem);
       translate: 0 -0.5rem;
       scale: 0.98;
-      transition: opacity 200ms ease-out, translate 200ms ease-out, scale 200ms ease-out, display 200ms ease-out allow-discrete, overlay 200ms ease-out allow-discrete;
-    }
-    .megamenu [popover]:popover-open {
-      opacity: 100%;
-      @starting-style {
-        opacity: 0%;
+      @media (prefers-reduced-motion: no-preference) {
+        transition: opacity 200ms ease-out, translate 200ms ease-out, scale 200ms ease-out, display 200ms ease-out allow-discrete, overlay 200ms ease-out allow-discrete;
+      }
+      &:popover-open {
+        opacity: 100%;
+        @starting-style {
+          opacity: 0%;
+        }
       }
     }
     .megamenu:has([popover]:popover-open) [popover] {
@@ -361,14 +413,12 @@
       opacity: 100%;
       background-color: var(--color-base-100);
       margin-top: var(--mm-mt, 4rem);
-    }
-    .megamenu:popover-open [popovertarget], .megamenu:popover-open   > [popover]:not(:nth-of-type(1)) {
-      display: var(--mm-display, none);
-    }
-    .megamenu:popover-open::backdrop {
-      background-color: var(--mm-backdrop, oklch(0% 0 0/ 0.4));
-    }
-    .megamenu:popover-open {
+      [popovertarget],  > [popover]:not(:nth-of-type(1)) {
+        display: var(--mm-display, none);
+      }
+      &::backdrop {
+        background-color: var(--mm-backdrop, oklch(0% 0 0/ 0.4));
+      }
       border-inline-width: 0;
       position-area: block-end;
       top: 0;
@@ -376,59 +426,60 @@
       max-block-size: 80svh;
       translate: 0 0;
       scale: 1;
-      transition: opacity 200ms ease-out, translate 200ms ease-out, scale 200ms ease-out, display 200ms ease-out allow-discrete, overlay 200ms ease-out allow-discrete;
-    }
-    @starting-style {
-      .megamenu:popover-open {
+      @media (prefers-reduced-motion: no-preference) {
+        transition: opacity 200ms ease-out, translate 200ms ease-out, scale 200ms ease-out, display 200ms ease-out allow-discrete, overlay 200ms ease-out allow-discrete;
+      }
+      @starting-style {
         opacity: 0%;
       }
-    }
-    .megamenu:popover-open [popovertarget] {
-      pointer-events: none;
-      font-size: 0.875rem;
-      font-weight: 600;
-      color: var(--color-base-content);
-      @supports (color: color-mix(in lab, red, red)) {
-        color: color-mix(in oklab, var(--color-base-content) 40%, transparent);
+      [popovertarget] {
+        pointer-events: none;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--color-base-content);
+        @supports (color: color-mix(in lab, red, red)) {
+          color: color-mix(in oklab, var(--color-base-content) 40%, transparent);
+        }
+        &:after {
+          content: none;
+        }
       }
-      &:after {
-        content: none;
+      & > :is(a, button):not([popovertarget]) {
+        margin-inline: calc(0.25rem * 2);
+        width: fit-content;
+        gap: calc(0.25rem * 2);
+        border-radius: var(--radius-field);
+        --tw-border-style: none;
+        border-style: none;
+        padding-inline: calc(0.25rem * 3);
+        padding-block: calc(0.25rem * 1.5);
+        height: auto;
+        anchor-name: none;
+        &:hover {
+          background-color: var(--color-base-content);
+          @supports (color: color-mix(in lab, red, red)) {
+            background-color: color-mix(in oklab, var(--color-base-content) 10%, transparent);
+          }
+          box-shadow: 0 1px oklch(0% 0 0 / 0.01) inset, 0 -1px oklch(100% 0 0 / 0.01) inset;
+        }
       }
-    }
-    .megamenu:popover-open [popover] {
-      position: relative;
-      display: block;
-      max-height: none;
-      overflow: visible;
-      background-color: transparent;
-      opacity: 100%;
-      border: none;
+      [popover] {
+        position: relative;
+        display: block;
+        max-height: none;
+        overflow: visible;
+        background-color: transparent;
+        opacity: 100%;
+        border: none;
+        translate: none;
+        scale: none;
+        &:first-of-type {
+          width: 100%;
+        }
+      }
     }
   }
   @layer daisyui.l1.l2.l3 {
-    .megamenu:not(:has([popovertarget]:hover, [popover]:popover-open)) .megamenu-active {
-      background-color: transparent;
-    }
-    .megamenu:has([popovertarget]:hover):not(:has([popover]:popover-open)) .megamenu-active {
-      inset: anchor(var(--mm-anchor) top) anchor(var(--mm-anchor) end) anchor(var(--mm-anchor) bottom) anchor(var(--mm-anchor) start);
-    }
-    .megamenu:has([popover]:popover-open) .megamenu-active {
-      inset: anchor(var(--mm-anchor) top) anchor(var(--mm-anchor) end) anchor(var(--mm-anchor) bottom) anchor(var(--mm-anchor) start);
-    }
-    .megamenu-active {
-      pointer-events: none;
-      position: absolute;
-      background-color: var(--color-base-content);
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .megamenu-active {
-        background-color: color-mix(in oklab, var(--color-base-content) 10%, transparent);
-      }
-    }
-    .megamenu-active {
-      border-radius: var(--radius-field);
-      transition: inset 300ms linear(0, 0.5 10%, 0.9 30%, 1.05 50%, 1.1 75%, 1), background-color 200ms ease-out;
-    }
     .menu {
       display: flex;
       width: fit-content;
@@ -444,21 +495,21 @@
       margin-inline-start: calc(0.25rem * 4);
       padding-inline-start: calc(0.25rem * 2);
       white-space: nowrap;
-    }
-    .menu :where(li ul, li menu):before {
-      position: absolute;
-      inset-inline-start: calc(0.25rem * 0);
-      top: calc(0.25rem * 3);
-      bottom: calc(0.25rem * 3);
-      background-color: var(--color-base-content);
-      opacity: 10%;
-      width: var(--border);
-      content: "";
+      &:before {
+        position: absolute;
+        inset-inline-start: calc(0.25rem * 0);
+        top: calc(0.25rem * 3);
+        bottom: calc(0.25rem * 3);
+        background-color: var(--color-base-content);
+        opacity: 10%;
+        width: var(--border);
+        content: "";
+      }
     }
     .menu :where(li > .menu-dropdown:not(.menu-dropdown-show)) {
       display: none;
     }
-    .menu :where(li:not(.menu-title) > :not(ul, menu, details, .menu-title, .btn)) {
+    .menu :where(li:not(.menu-title) > *:not(ul, menu, details, .menu-title, .btn)), .menu  :where(li:not(.menu-title) > details > summary:not(.menu-title)) {
       display: grid;
       grid-auto-flow: column;
       align-content: flex-start;
@@ -468,53 +519,39 @@
       padding-inline: calc(0.25rem * 3);
       padding-block: calc(0.25rem * 1.5);
       text-align: start;
-      transition-property: color, background-color, box-shadow;
-      transition-duration: 0.2s;
-      transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
-      grid-auto-columns: minmax(auto, max-content) auto max-content;
-      user-select: none;
-    }
-    .menu :where(li:not(.menu-title) > details > summary:not(.menu-title)) {
-      display: grid;
-      grid-auto-flow: column;
-      align-content: flex-start;
-      align-items: center;
-      gap: calc(0.25rem * 2);
-      border-radius: var(--radius-field);
-      padding-inline: calc(0.25rem * 3);
-      padding-block: calc(0.25rem * 1.5);
-      text-align: start;
-      transition-property: color, background-color, box-shadow;
-      transition-duration: 0.2s;
-      transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+      @media (prefers-reduced-motion: no-preference) {
+        transition-property: color, background-color, box-shadow;
+        transition-duration: 0.2s;
+        transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+      }
       grid-auto-columns: minmax(auto, max-content) auto max-content;
       user-select: none;
     }
     .menu :where(li > details > summary) {
       --tw-outline-style: none;
       outline-style: none;
-    }
-    @media (forced-colors: active) {
-      .menu :where(li > details > summary) {
-        outline: 2px solid transparent;
-        outline-offset: 2px;
+      &::-webkit-details-marker {
+        display: none;
       }
     }
-    .menu :where(li > details > summary)::-webkit-details-marker {
-      display: none;
-    }
-    :is(.menu :where(li > details > summary), .menu :where(li > .menu-dropdown-toggle)):after {
+    :is(.menu :where(li > details > summary), .menu  :where(li > .menu-dropdown-toggle)):after {
       justify-self: flex-end;
       display: block;
       height: 0.375rem;
       width: 0.375rem;
       rotate: -135deg;
       translate: 0 -1px;
-      transition-property: rotate, translate;
-      transition-duration: 0.2s;
+      @media (prefers-reduced-motion: no-preference) {
+        transition-property: rotate, translate;
+        transition-duration: 0.2s;
+      }
       content: "";
       transform-origin: 50% 50%;
       box-shadow: 2px 2px inset;
+      @media (forced-colors: active) {
+        border-style: solid;
+        border-width: 2px 0 0 2px;
+      }
       pointer-events: none;
     }
     .menu details {
@@ -523,9 +560,7 @@
     }
     .menu details::details-content {
       block-size: 0;
-    }
-    @media (prefers-reduced-motion: no-preference) {
-      .menu details::details-content {
+      @media (prefers-reduced-motion: no-preference) {
         transition-behavior: allow-discrete;
         transition-property: block-size, content-visibility;
         transition-duration: 0.2s;
@@ -535,74 +570,39 @@
     .menu details[open]::details-content {
       block-size: auto;
     }
-    .menu :where(li > details[open] > summary):after {
+    .menu :where(li > details[open] > summary):after, .menu  :where(li > .menu-dropdown-toggle.menu-dropdown-show):after {
       rotate: 45deg;
       translate: 0 1px;
     }
-    .menu :where(li > .menu-dropdown-toggle.menu-dropdown-show):after {
-      rotate: 45deg;
-      translate: 0 1px;
-    }
-    .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ).menu-focus {
+    .menu :where(li:not(.menu-title, .disabled) > *:not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ).menu-focus, .menu :where(li:not(.menu-title, .disabled) > *:not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):focus-visible {
       cursor: pointer;
       background-color: var(--color-base-content);
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ).menu-focus {
+      @supports (color: color-mix(in lab, red, red)) {
         background-color: color-mix(in oklab, var(--color-base-content) 10%, transparent);
       }
-    }
-    .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ).menu-focus {
       color: var(--color-base-content);
       --tw-outline-style: none;
       outline-style: none;
-    }
-    @media (forced-colors: active) {
-      .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ).menu-focus {
+      @media (forced-colors: active) {
         outline: 2px solid transparent;
         outline-offset: 2px;
       }
+      @media (forced-colors: active) {
+        outline-offset: -2px;
+      }
     }
-    .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):focus-visible {
+    .menu :where(li:not(.menu-title, .disabled) > *:not(ul, menu, details, .menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover, li:not(.menu-title, .disabled) > details > summary:not(.menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover ) {
       cursor: pointer;
       background-color: var(--color-base-content);
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):focus-visible {
+      @supports (color: color-mix(in lab, red, red)) {
         background-color: color-mix(in oklab, var(--color-base-content) 10%, transparent);
       }
-    }
-    .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):focus-visible {
-      color: var(--color-base-content);
       --tw-outline-style: none;
       outline-style: none;
-    }
-    @media (forced-colors: active) {
-      .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title), li:not(.menu-title, .disabled) > details > summary:not(.menu-title) ):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):focus-visible {
+      @media (forced-colors: active) {
         outline: 2px solid transparent;
         outline-offset: 2px;
       }
-    }
-    .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover, li:not(.menu-title, .disabled) > details > summary:not(.menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover ) {
-      cursor: pointer;
-      background-color: var(--color-base-content);
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover, li:not(.menu-title, .disabled) > details > summary:not(.menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover ) {
-        background-color: color-mix(in oklab, var(--color-base-content) 10%, transparent);
-      }
-    }
-    .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover, li:not(.menu-title, .disabled) > details > summary:not(.menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover ) {
-      --tw-outline-style: none;
-      outline-style: none;
-    }
-    @media (forced-colors: active) {
-      .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover, li:not(.menu-title, .disabled) > details > summary:not(.menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover ) {
-        outline: 2px solid transparent;
-        outline-offset: 2px;
-      }
-    }
-    .menu :where(li:not(.menu-title, .disabled) > :not(ul, menu, details, .menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover, li:not(.menu-title, .disabled) > details > summary:not(.menu-title):not(.menu-active, :active, .btn, [aria-current]:not([aria-current="false"], [aria-current=""]) ):hover ) {
       box-shadow: 0 1px oklch(0% 0 0 / 0.01) inset, 0 -1px oklch(100% 0 0 / 0.01) inset;
     }
     .menu :where(li:empty) {
@@ -618,30 +618,33 @@
       flex-direction: column;
       flex-wrap: wrap;
       align-items: stretch;
-    }
-    .menu :where(li) .badge {
-      justify-self: flex-end;
-    }
-    .menu :where(li) > :not(ul, menu, .menu-title, details, .btn):active, .menu :where(li) > :not(ul, menu, .menu-title, details, .btn).menu-active, .menu :where(li) > :not(ul, menu, .menu-title, details, .btn):is([aria-current]:not([aria-current="false"], [aria-current=""]) ), .menu :where(li) > details > summary:active {
-      --tw-outline-style: none;
-      outline-style: none;
-      @media (forced-colors: active) {
-        outline: 2px solid transparent;
-        outline-offset: 2px;
+      .badge {
+        justify-self: flex-end;
       }
-      color: var(--menu-active-fg);
-      background-color: var(--menu-active-bg);
-      background-size: auto, calc(var(--noise) * 100%);
-      background-image: none, var(--fx-noise);
-      &:not(&:active) {
-        box-shadow: 0 2px calc(var(--depth) * 3px) -2px var(--menu-active-bg);
+      & > *:not(ul, menu, .menu-title, details, .btn):active, & > *:not(ul, menu, .menu-title, details, .btn).menu-active, & > *:not(ul, menu, .menu-title, details, .btn):is([aria-current]:not([aria-current="false"], [aria-current=""]) ), & > details > summary:active {
+        --tw-outline-style: none;
+        outline-style: none;
+        @media (forced-colors: active) {
+          outline: 2px solid transparent;
+          outline-offset: 2px;
+        }
+        color: var(--menu-active-fg);
+        background-color: var(--menu-active-bg);
+        background-size: auto, calc(var(--noise) * 100%);
+        background-image: none, var(--fx-noise);
+        &:not(&:active) {
+          box-shadow: 0 2px calc(var(--depth) * 3px) -2px var(--menu-active-bg);
+        }
       }
-    }
-    .menu :where(li).menu-disabled, .menu :where(li)  [disabled] {
-      pointer-events: none;
-      color: var(--color-base-content);
-      @supports (color: color-mix(in lab, red, red)) {
-        color: color-mix(in oklab, var(--color-base-content) 20%, transparent);
+      &.menu-disabled, [disabled] {
+        pointer-events: none;
+        color: var(--color-base-content);
+        @supports (color: color-mix(in lab, red, red)) {
+          color: color-mix(in oklab, var(--color-base-content) 20%, transparent);
+        }
+        @media (forced-colors: active) {
+          color: GrayText;
+        }
       }
     }
     .menu .dropdown:focus-within .menu-dropdown-toggle:after {
@@ -651,13 +654,36 @@
     .menu .dropdown-content {
       margin-top: calc(0.25rem * 2);
       padding: calc(0.25rem * 2);
+      &:before {
+        display: none;
+      }
     }
-    .menu .dropdown-content:before {
-      display: none;
+    .megamenu-active {
+      pointer-events: none;
+      position: absolute;
+      background-color: var(--color-base-content);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .megamenu-active {
+        background-color: color-mix(in oklab, var(--color-base-content) 10%, transparent);
+      }
+    }
+    .megamenu-active {
+      border-radius: var(--radius-field);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .megamenu-active {
+        transition: inset 300ms linear(0, 0.5 10%, 0.9 30%, 1.05 50%, 1.1 75%, 1), background-color 200ms ease-out;
+      }
     }
     :where(.btn) {
       width: unset;
     }
+  }
+  .prose :where(a.btn:not(.btn-link)):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
+    text-decoration-line: none;
+  }
+  @layer daisyui.l1.l2.l3 {
     .btn {
       --size: calc(var(--size-field, 0.25rem) * 10);
       --btn-p: 1rem;
@@ -725,46 +751,33 @@
     }
     .btn:is([type="checkbox"], [type="radio"]) {
       appearance: none;
-    }
-    .btn:is([type="checkbox"], [type="radio"])[aria-label]::after {
-      --tw-content: attr(aria-label);
-      content: var(--tw-content);
+      &[aria-label]::after {
+        --tw-content: attr(aria-label);
+        content: var(--tw-content);
+      }
     }
     .btn:where(:checked:not(.filter [type="radio"].btn)) {
       --btn-color: var(--color-primary);
       --btn-fg: var(--color-primary-content);
     }
   }
-  .prose :where(a.btn:not(.btn-link)):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
-    text-decoration-line: none;
-  }
   @layer daisyui.l1 {
     @media (hover: hover) {
       .btn:hover {
         --btn-bg: var(--btn-color, var(--color-base-200));
-      }
-      @supports (color: color-mix(in lab, red, red)) {
-        .btn:hover {
+        @supports (color: color-mix(in lab, red, red)) {
           --btn-bg: color-mix(in oklab, var(--btn-color, var(--color-base-200)), #000 7%);
         }
-      }
-      .btn:hover {
         color: var(--btn-fg);
         --btn-border: var(--btn-bg);
-      }
-      @supports (color: color-mix(in lab, red, red)) {
-        .btn:hover {
+        @supports (color: color-mix(in lab, red, red)) {
           --btn-border: color-mix(in oklab, var(--btn-bg), #000 calc(var(--depth) * 5%));
         }
-      }
-      .btn:hover {
         --btn-border-style: solid;
         --btn-inset: 0 0.5px 0 0.5px oklch(100% 0 0 / calc(var(--depth) * 6%));
         --btn-shadow: 0 3px 2px -2px var(--btn-bg),
           0 4px 3px -2px var(--btn-bg);
-      }
-      @supports (color: color-mix(in lab, red, red)) {
-        .btn:hover {
+        @supports (color: color-mix(in lab, red, red)) {
           --btn-shadow: 0 3px 2px -2px color-mix(in oklab, var(--btn-bg) calc(var(--depth) * 30%), #0000),
           0 4px 3px -2px color-mix(in oklab, var(--btn-bg) calc(var(--depth) * 30%), #0000);
         }
@@ -773,22 +786,14 @@
     .btn:active:not(.btn-active, [aria-pressed="true"], [aria-checked="true"], [aria-current]:not([aria-current="false"], [aria-current=""]) ) {
       translate: 0 0.5px;
       --btn-bg: var(--btn-color, var(--color-base-200));
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .btn:active:not(.btn-active, [aria-pressed="true"], [aria-checked="true"], [aria-current]:not([aria-current="false"], [aria-current=""]) ) {
+      @supports (color: color-mix(in lab, red, red)) {
         --btn-bg: color-mix(in oklab, var(--btn-color, var(--color-base-200)), #000 5%);
       }
-    }
-    .btn:active:not(.btn-active, [aria-pressed="true"], [aria-checked="true"], [aria-current]:not([aria-current="false"], [aria-current=""]) ) {
       color: var(--btn-fg, var(--color-base-content));
       --btn-border: var(--btn-color, var(--color-base-200));
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .btn:active:not(.btn-active, [aria-pressed="true"], [aria-checked="true"], [aria-current]:not([aria-current="false"], [aria-current=""]) ) {
+      @supports (color: color-mix(in lab, red, red)) {
         --btn-border: color-mix(in oklab, var(--btn-color, var(--color-base-200)), #000 7%);
       }
-    }
-    .btn:active:not(.btn-active, [aria-pressed="true"], [aria-checked="true"], [aria-current]:not([aria-current="false"], [aria-current=""]) ) {
       --btn-border-style: solid;
       --btn-inset: 0 0 0 0 oklch(0% 0 0/0);
       --btn-shadow: 0 0 0 0 oklch(0% 0 0/0);
@@ -797,33 +802,20 @@
       --btn-bg: var(--btn-color, var(--color-base-200));
       color: var(--btn-fg, var(--color-base-content));
       --btn-border: var(--btn-bg);
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .btn:where(:checked:not(.filter [type="radio"].btn), :not([type="radio"], [type="checkbox"]):focus-visible ) {
+      @supports (color: color-mix(in lab, red, red)) {
         --btn-border: color-mix(in oklab, var(--btn-bg), #000 calc(var(--depth) * 5%));
       }
-    }
-    .btn:where(:checked:not(.filter [type="radio"].btn), :not([type="radio"], [type="checkbox"]):focus-visible ) {
       --btn-border-style: solid;
       --btn-inset: 0 0.5px 0 0.5px oklch(100% 0 0 / calc(var(--depth) * 6%));
       --btn-shadow: 0 3px 2px -2px var(--btn-bg),
         0 4px 3px -2px var(--btn-bg);
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .btn:where(:checked:not(.filter [type="radio"].btn), :not([type="radio"], [type="checkbox"]):focus-visible ) {
+      @supports (color: color-mix(in lab, red, red)) {
         --btn-shadow: 0 3px 2px -2px color-mix(in oklab, var(--btn-bg) calc(var(--depth) * 30%), #0000),
         0 4px 3px -2px color-mix(in oklab, var(--btn-bg) calc(var(--depth) * 30%), #0000);
       }
-    }
-    .btn:where(:checked:not(.filter [type="radio"].btn), :not([type="radio"], [type="checkbox"]):focus-visible ) {
       isolation: isolate;
     }
-    .btn:focus-visible {
-      outline-width: 2px;
-      outline-style: solid;
-      isolation: isolate;
-    }
-    .btn:has(:focus-visible) {
+    .btn:focus-visible, .btn:has(:focus-visible) {
       outline-width: 2px;
       outline-style: solid;
       isolation: isolate;
@@ -873,10 +865,14 @@
     }
     .btn:is(.btn-disabled, :disabled, [disabled], [aria-disabled="true"]):not(.btn-link, .btn-ghost) {
       background-color: var(--color-base-content);
-    }
-    @supports (color: color-mix(in lab, red, red)) {
-      .btn:is(.btn-disabled, :disabled, [disabled], [aria-disabled="true"]):not(.btn-link, .btn-ghost) {
+      @supports (color: color-mix(in lab, red, red)) {
         background-color: color-mix(in oklab, var(--color-base-content) 10%, transparent);
+      }
+    }
+    @media (forced-colors: active) {
+      .btn:is(.btn-disabled, :disabled, [disabled], [aria-disabled="true"]) {
+        color: GrayText;
+        border-color: GrayText;
       }
     }
   }
@@ -1552,11 +1548,6 @@
   .prose :where(a.btn:not(.btn-link)):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
     text-decoration-line: none;
   }
-  @layer daisyui.l1.l2.l3 {
-    .aura:has( > .btn,  > .input,  > .select) {
-      --aura-radius: var(--radius-field);
-    }
-  }
   @media (hover: hover) {
     .hover\:bg-primary-content\/10:hover {
       background-color: var(--color-primary-content);
@@ -1589,7 +1580,11 @@
         --mm-backdrop: transparent;
         translate: 0 -0.5rem;
         scale: 0.98;
-        transition: opacity 200ms ease-out, translate 200ms ease-out, scale 200ms ease-out, display 200ms ease-out allow-discrete, overlay 200ms ease-out allow-discrete;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .max-md\:megamenu-vertical {
+          transition: opacity 200ms ease-out, translate 200ms ease-out, scale 200ms ease-out, display 200ms ease-out allow-discrete, overlay 200ms ease-out allow-discrete;
+        }
       }
       .max-md\:megamenu-vertical:not([popover]:popover-open) {
         position: revert;
@@ -1604,14 +1599,12 @@
         font-size: 0.875rem;
         font-weight: 600;
         color: var(--color-base-content);
-      }
-      @supports (color: color-mix(in lab, red, red)) {
-        .max-md\:megamenu-vertical [popovertarget] {
+        @supports (color: color-mix(in lab, red, red)) {
           color: color-mix(in oklab, var(--color-base-content) 40%, transparent);
         }
-      }
-      .max-md\:megamenu-vertical [popovertarget]:after {
-        content: none;
+        &:after {
+          content: none;
+        }
       }
       .max-md\:megamenu-vertical [popover] {
         position: relative;
@@ -1620,6 +1613,22 @@
         background-color: transparent;
         opacity: 100%;
         border: none;
+      }
+    }
+    @layer daisyui.l1 {
+      .max-md\:megamenu-vertical {
+        overflow-y: auto;
+        max-block-size: 80svh;
+      }
+      @supports (max-block-size: -webkit-fill-available) {
+        .max-md\:megamenu-vertical {
+          max-block-size: -webkit-fill-available;
+        }
+      }
+      @supports (max-block-size: stretch) {
+        .max-md\:megamenu-vertical {
+          max-block-size: stretch;
+        }
       }
     }
   }
@@ -1697,6 +1706,16 @@
   --tw-prose-td-borders: var(--color-base-300);
 }
 @layer base {
+  @property --radialprogress {
+    syntax: "<percentage>";
+    inherits: true;
+    initial-value: 0%;
+  }
+  @property --aura-angle {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 0deg;
+  }
   :root, [data-theme] {
     background-color: var(--root-bg);
     color: var(--color-base-content);
@@ -1708,7 +1727,6 @@
     --root-bg: var(--color-base-100);
   }
   :root {
-    --fx-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.34' numOctaves='4' stitchTiles='stitch'%3E%3C/feTurbulence%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23a)' opacity='0.2'%3E%3C/rect%3E%3C/svg%3E");
     --page-has-backdrop: var(--page-scroll-lock) 1;
     --page-scroll-bg: var(--page-scroll-lock)
     var(--root-bg, #0000);
@@ -1717,7 +1735,9 @@
     color-mix(in srgb, var(--root-bg, #0000), oklch(0% 0 0) calc(var(--page-has-backdrop, 0) * 40%));
     }
     background-image: var(--page-scroll-lock) linear-gradient(var(--root-bg, #0000), var(--root-bg, #0000));
-    transition: var(--page-scroll-lock) background-color 0.3s ease-out;
+    @media (prefers-reduced-motion: no-preference) {
+      transition: var(--page-scroll-lock) background-color 0.3s ease-out;
+    }
     animation: var(--page-scroll-lock) set-page-has-scroll forwards;
     animation-timeline: var(--page-scroll-lock) scroll();
     --page-has-scroll: initial;
@@ -1728,26 +1748,19 @@
       --page-has-scroll:  ;
     }
   }
-  @property --radialprogress {
-    syntax: "<percentage>";
-    inherits: true;
-    initial-value: 0%;
+  :root {
+    --page-scroll-lock: initial;
+    --page-overflow: var(--page-scroll-lock) hidden;
   }
-  @property --aura-angle {
-    syntax: "<angle>";
-    inherits: false;
-    initial-value: 0deg;
+  :root:not(span) {
+    overflow: var(--page-overflow);
   }
   :root {
     scrollbar-color: currentColor #0000;
     @supports (color: color-mix(in lab, red, red)) {
       scrollbar-color: color-mix(in oklch, currentColor 35%, #0000) #0000;
     }
-    --page-scroll-lock: initial;
-    --page-overflow: var(--page-scroll-lock) hidden;
-  }
-  :root:not(span) {
-    overflow: var(--page-overflow);
+    --fx-noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.34' numOctaves='4' stitchTiles='stitch'%3E%3C/feTurbulence%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23a)' opacity='0.2'%3E%3C/rect%3E%3C/svg%3E");
   }
 }
 @keyframes rotator {
@@ -1761,22 +1774,20 @@
     translate: 0 -100%;
   }
 }
+@keyframes radio {
+  0% {
+    padding: 5px;
+  }
+  50% {
+    padding: 3px;
+  }
+}
 @keyframes skeleton {
   0% {
     background-position: 150%;
   }
   100% {
     background-position: -50%;
-  }
-}
-@keyframes menu {
-  0% {
-    opacity: 0;
-  }
-}
-@keyframes dropdown {
-  0% {
-    opacity: 0;
   }
 }
 @keyframes toast {
@@ -1787,20 +1798,6 @@
   100% {
     scale: 1;
     opacity: 1;
-  }
-}
-@keyframes radio {
-  0% {
-    padding: 5px;
-  }
-  50% {
-    padding: 3px;
-  }
-}
-@keyframes rating {
-  0%, 40% {
-    scale: 1.1;
-    filter: brightness(1.05) contrast(1.05);
   }
 }
 @keyframes progress {
@@ -1834,6 +1831,27 @@
     filter: blur(1.5rem);
   }
 }
+@keyframes rating {
+  0%, 40% {
+    scale: 1.1;
+    filter: brightness(1.05) contrast(1.05);
+  }
+}
+@keyframes dropdown {
+  0% {
+    opacity: 0;
+  }
+}
+@keyframes menu {
+  0% {
+    opacity: 0;
+  }
+}
+@keyframes menu-paged-page-in {
+  from {
+    translate: var(--menu-paged-enter-x) var(--menu-paged-enter-y);
+  }
+}
 @layer base {
   :where(:root),:root:has(input.theme-controller[value="hrbatypes"]:checked),[data-theme="hrbatypes"] {
     color-scheme: light;
@@ -1857,7 +1875,7 @@
   inherits: false;
 }
 @layer properties {
-  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
       --tw-border-style: solid;
       --tw-font-weight: initial;

@@ -24,10 +24,11 @@ Title: Odkazy
 ## Lyžařské (a jiné) výsledky
 
 - [SportSoft](https://sportsoft.cz/)
-- [sport-časomíra.cz](http://sport-casomira.cz/)
-- [Sportis](http://sportis.cz/)
-- [Sportchallenge](https://www.sportchallenge.cz/)
+- [sport-casomira.cz](https://sport-casomira.cz/)
 - [jkTiming](https://jktiming.cz/race)
+- [sportovniservis.cz](https://sportt.cz/racesResults)
+- [Sportchallenge](https://www.sportchallenge.cz/)
+- [Sportis](https://sportis.cz/)
 - [běhej.com](https://www.behej.com/bezecke-tabulky/zavodnici)
 
 ## Stránky dalších akademických oddílů

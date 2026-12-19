@@ -17,7 +17,7 @@ Změny vyhrazeny, případné další závody budou doplněny v průběhu zimy.
 ## [VŠ liga](https://www.vs-liga.cz/)
 
 - **1. kolo** 3. ledna, Horní Mísečky
-- **2. kolo** ???, Akademické mistrovství ČR, Nové Město na Moravě
+- **2. kolo** 16. - 18. února, Akademické mistrovství ČR, Nové Město na Moravě
 - **3. kolo** ???, Jablonec nad Nisou - Břízky
 
 ## Něco pro dálkoplazy
